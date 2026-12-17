@@ -1,7 +1,8 @@
 {
-  "functions": {
-    "server.js": {
-      "includeFiles": "public/**"
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index.html"
     }
-  }
+  ]
 }
